@@ -25,7 +25,7 @@ export function Header() {
           className="flex items-center gap-2 text-lg font-semibold md:text-base"
         >
           <Logo />
-          <span className="sr-only">MarketSage AI</span>
+          <span className="sr-only">MarketMatrix</span>
         </Link>
       </nav>
       {/* Mobile Menu can be added here if needed */}

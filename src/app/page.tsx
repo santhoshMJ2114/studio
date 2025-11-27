@@ -22,7 +22,7 @@ export default function AuthenticationPage() {
       <div className="flex items-center justify-center py-12">
         <div className="mx-auto grid w-[350px] gap-6">
           <div className="grid gap-2 text-center">
-            <h1 className="text-3xl font-bold">Welcome to MarketSage AI</h1>
+            <h1 className="text-3xl font-bold">Welcome to MarketMatrix</h1>
             <p className="text-balance text-muted-foreground">
               Enter your credentials to access your dashboard
             </p>
